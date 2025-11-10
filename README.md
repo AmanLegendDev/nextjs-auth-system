@@ -1,36 +1,120 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# NextAuth Authentication System (GitHub + Google + Credentials + MongoDB)
 
-## Getting Started
+A complete authentication system built with **Next.js 16**, **NextAuth.js**, and **MongoDB**.  
+This project includes modern auth options:
 
-First, run the development server:
+✅ GitHub Login  
+✅ Google Login  
+✅ Credentials Login (Email + Password)  
+✅ Password Hashing (bcrypt)  
+✅ MongoDB Database Storage  
+✅ Protected Dashboard (session based)  
+✅ JWT Strategy  
+✅ User Model + Signup API  
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Tech Stack
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+- Next.js 16 (App Router)
+- NextAuth.js
+- MongoDB Atlas
+- Mongoose
+- Bcrypt.js
+- React
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
 
-To learn more about Next.js, take a look at the following resources:
+Live demo ##  (nextjs-auth-system-sand.vercel.app)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🔐 Features
 
-## Deploy on Vercel
+### ✅ 1. Signup  
+- Name, email, password  
+- Password gets hashed using **bcrypt**  
+- User saved in MongoDB
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### ✅ 2. Login  
+Three methods:
+- Login with **GitHub**
+- Login with **Google**
+- Login with **Credentials** (compares hashed password)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### ✅ 3. Protected Dashboard  
+Accessible only when authenticated (`useSession`)
+
+### ✅ 4. JWT Session  
+- NextAuth session strategy → `jwt`
+- Stores user ID, name, email
+
+---
+
+## 📁 Project Structure
+src/ ├── app/ │   ├── login/ │   │    └── page.js │   ├── signup/ │   │    └── page.js │   ├── dashboard/ │   │    └── page.js │   └── api/ │        ├── auth/[...nextauth]/route.js │        └── signup/route.js ├── lib/ │    └── mongodb.js ├── models/ │    └── User.js └── component/ └── Provider.js
+
+---
+
+## ⚙️ Environment Variables
+
+Create **.env.local**:
+
+GITHUB_ID=your_id GITHUB_SECRET=your_secret
+
+GOOGLE_ID=your_id GOOGLE_SECRET=your_secret
+
+MONGODB_URI=your_connection_string MONGODB_DB=authpractice
+
+NEXTAUTH_URL=http://localhost:3000 NEXTAUTH_SECRET=your_secret_key
+
+---
+
+## ▶️ How to Run
+
+npm install npm run dev
+
+---
+
+## ✅ Screenshots
+
+- Login Page  
+- Signup Page  
+- Dashboard  
+- MongoDB User Document  
+
+(Add later)
+
+---
+
+## 🔥 Why I Built This
+
+To understand real-world authentication system:  
+- Database integration  
+- Hashed passwords  
+- OAuth providers  
+- Server-side API  
+- Protected routing  
+This repo will be used in my future full-stack projects.
+
+---
+
+## 📌 Notes
+
+This is a learning project.  
+Next version:  
+✅ Profile page  
+✅ Update password  
+✅ Forgot password  
+✅ Role-based auth
+
+---
+
+## 📣 Author
+
+**Aman Legends**  
+Frontend Developer  
+Next.js | React | JavaScript | motion 
+
+
+---
