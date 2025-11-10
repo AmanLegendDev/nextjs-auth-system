@@ -25,8 +25,10 @@ This project includes modern auth options:
 
 ---
 
+## 🔗 Live Demo
 
-Live demo ##  (nextjs-auth-system-sand.vercel.app)
+**Live Project:**  
+https://nextjs-auth-system-sand.vercel.app
 
 
 ## 🔐 Features
